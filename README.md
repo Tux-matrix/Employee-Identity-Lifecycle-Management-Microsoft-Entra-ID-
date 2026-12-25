@@ -110,8 +110,7 @@ Verify Changes
 
 Screenshots documenting the practical implementation are included in the repository.
 
-- Phase 1: Employee provisioning and group management.
-- Phase 2: Employee department transfer (Mover).
+- Phase 1: Employee department transfer (Mover).
 
 ###
 
